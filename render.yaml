@@ -1,0 +1,9 @@
+services:
+  - type: web
+    name: sigmachat
+    runtime: node
+    plan: free
+    branch: latest_branch
+    buildCommand: npm install
+    startCommand: npm start
+    healthCheckPath: /
